@@ -1,0 +1,30 @@
+# 瀬戸ゆきほ 個人HP
+User-agent: *
+Allow: /
+
+# AI検索・AI学習用クローラー（AI検索に載せるため許可）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://yukihowrites.com/sitemap.xml
